@@ -1,0 +1,27 @@
+# Build and packaging outputs
+build/
+dist/
+out/
+.vs/
+CMakeUserPresets.json
+
+# User runtime data and recordings
+clips/
+robrun_companion.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Compiled artifacts & debug symbols
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
